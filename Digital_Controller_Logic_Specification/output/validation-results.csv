@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,See console output and output/validation-results.csv
+T02,Missing input_a,REJECT,REJECT,PASS,See console output and output/validation-results.csv
+T03,Constraint violation: input_a=2,REJECT,REJECT,PASS,See console output and output/validation-results.csv
