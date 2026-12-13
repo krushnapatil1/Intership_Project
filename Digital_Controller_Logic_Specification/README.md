@@ -1,4 +1,4 @@
-# Digital Controller Logic Specification
+# Digital Controller Logic Specification 
 
 ## Project objective
 Specify and validate a fictional digital controller using the supplied synthetic practice CSV data. The required internship deliverable is a truth table with documented clock/reset assumptions and validation evidence.
